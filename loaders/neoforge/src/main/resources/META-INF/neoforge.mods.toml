@@ -4,7 +4,7 @@ license="MIT"
 issueTrackerURL="https://github.com/CommonMods/f2-snips/issues"
 
 [[mods]]
-logoFile="assets/f2_snips/icon.png"
+${iconKey}="assets/f2_snips/icon.png"
 modId="${modId}"
 version="${modVersion}"
 displayName="${modName}"
