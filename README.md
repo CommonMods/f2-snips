@@ -6,7 +6,9 @@ Press **F2** to save a Minecraft screenshot and copy it to the clipboard. Open t
 
 [日本語](docs/ja.md) · [Português do Brasil](docs/pt-BR.md) · [Deutsch](docs/de.md) · [Español](docs/es.md) · [Français](docs/fr.md) · [简体中文](docs/zh-CN.md) · [한국어](docs/ko.md) · [Русский](docs/ru.md) · [Tiếng Việt](docs/vi.md)
 
-![F2 Snips in use](docs/preview.png)
+![Cropping a Minecraft screenshot, adding an arrow and covering the world seed](docs/demo.gif)
+
+[View a still screenshot](docs/preview.png)
 
 ## Before you share
 
